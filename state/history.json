@@ -359,7 +359,15 @@
   "915fc5351f": "2026-12-02",
   "1edfa8c909": "2026-12-02",
   "6105e92252": "2026-12-02",
-  "06fae6a4fe": "2026-12-02"
+  "06fae6a4fe": "2026-12-02",
+  "f5ed6dbb07": "2026-12-03",
+  "afc57644d5": "2026-12-03",
+  "c627a6cff7": "2026-12-03",
+  "4f005fbe40": "2026-12-03",
+  "1d71cf5280": "2026-12-03",
+  "442b693646": "2026-12-03",
+  "125347c3ad": "2026-12-03",
+  "10d5354883": "2026-12-03"
  },
  "posts": [
   {
@@ -766,6 +774,15 @@
    "media_id": "18003783860820620",
    "permalink": "https://www.instagram.com/p/DgdKKXfIznf/",
    "timestamp": "2026-12-02T18:06:09+0000"
+  },
+  {
+   "at": "2026-12-03T15:30:16+00:00",
+   "kind": "author",
+   "key": "Ralph Waldo Emerson",
+   "title": "The Wisdom of Ralph Waldo Emerson",
+   "media_id": "18157751173533481",
+   "permalink": "https://www.instagram.com/p/DgfdGukG0hX/",
+   "timestamp": "2026-12-03T15:30:12+0000"
   }
  ],
  "photos": []
